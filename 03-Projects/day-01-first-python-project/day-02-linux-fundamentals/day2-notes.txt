@@ -1,0 +1,11 @@
+[ ] Installed WSL 2 and Ubuntu
+[ ] Created my Linux username and password
+[ ] Updated Ubuntu packages
+[ ] Practiced whoami, pwd and ls
+[ ] Practiced cd and mkdir
+[ ] Created and read files using touch and cat
+[ ] Practiced cp and mv
+[ ] Understood chmod and Linux permissions
+[ ] Practiced sudo
+[ ] Checked IP addresses and routes
+[ ] Created my Linux practice directory structure
