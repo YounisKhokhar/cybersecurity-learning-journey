@@ -10,3 +10,7 @@ print("- Python")
 print("- Git")
 print("- GitHub")
 print("- Cybersecurity fundamentals")
+
+print("My goal is to become a Cybersecurity Engineer.")
+
+print("I will practice every single day.")
